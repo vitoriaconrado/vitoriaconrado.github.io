@@ -80,7 +80,7 @@ document.querySelectorAll(".filter").forEach((filter) => {
 });
 
 const projectDetails = {
-  map: ["Research · 2024", "Brazil’s bio-startup map", "An evolving visual index of companies working with biology, health, and the environment across Brazil.", "projects/startups_map.html", "Open interactive map ↗"],
+  map: ["Data analysis · 2026", "Alt Protein Startups Brazil Map", "An interactive map of Brazilian startups working in cultivated meat, fermentation, and plant-based food innovation.", "https://altprotein-startups-brazil-map-wivtipmzexyq5w9hxkg8td.streamlit.app/", "Open interactive map ↗"],
   web: ["Web experiment · ongoing", "In construction", "A quiet digital notebook for collecting observations, textures, and questions from everyday walks.", "#", "Project notes coming soon ↗"],
   repository: ["Data repository · 2026", "Reproducible materials for the study of cultivated meat regulation (Brazil)", "Open repository containing reproducible materials for the systematic mapping of scientific literature and official documents regarding the regulation of cultivated meat in Brazil. Includes screening records, R analysis, and PRISMA methodology documentation.", "https://github.com/vitoriaconrado/cultivated-meat-brazil-review", "Open GitHub repository ↗"],
 };
