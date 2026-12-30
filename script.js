@@ -8,7 +8,6 @@ const statusDescription = document.querySelector("#current-status-description");
 const statusControls = [...document.querySelectorAll(".status-control")];
 const currentUpdates = [
   ["Updating this site", "That's right, this one!"],
-  ["Solving some poster stuff for the II Cell Ag Congress", "Figuring out how illustrations for such legislation-heavy work & actual good practices for poster-making."],
   ["Updating my Notion archive", "Organizing notes, code, and boilerplates."],
 ];
 
