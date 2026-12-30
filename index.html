@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Vitória Teresa, a biology undergraduate at UFSC in Brazil. Research, projects and writing on food systems, public health and antimicrobial resistance in Latin America.">
+  <meta name="description" data-pt-content="Vitória Teresa, graduanda em Ciências Biológicas na UFSC. Pesquisas, projetos e textos sobre sistemas alimentares, saúde pública e resistência aos antimicrobianos na América Latina." content="Vitória Teresa, a biology undergraduate at UFSC in Brazil. Research, projects and writing on food systems, public health and antimicrobial resistance in Latin America.">
   <title>Vitória Teresa</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,152 +14,157 @@
 <body>
   <header class="site-header">
     <a href="#home" class="wordmark" data-tab-link="home">Vitória Teresa</a>
-    <nav id="main-navigation" class="tab-nav" aria-label="Main navigation">
-      <a href="#home" data-tab-link="home">Home</a>
-      <a href="#about" data-tab-link="about">About</a>
-      <a href="#research" data-tab-link="research">Research</a>
-      <a href="#projects" data-tab-link="projects">Projects</a>
-      <a href="#talks-writings" data-tab-link="talks-writings">Talks &amp; writings</a>
-      <a href="#contact" data-tab-link="contact">Contact</a>
+    <nav id="main-navigation" class="tab-nav" aria-label="Main navigation" data-pt-label="Navegação principal">
+      <a href="#home" data-tab-link="home" data-pt="Início">Home</a>
+      <a href="#about" data-tab-link="about" data-pt="Sobre">About</a>
+      <a href="#research" data-tab-link="research" data-pt="Pesquisa">Research</a>
+      <a href="#projects" data-tab-link="projects" data-pt="Projetos">Projects</a>
+      <a href="#talks-writings" data-tab-link="talks-writings" data-pt="Palestras e textos">Talks &amp; writings</a>
+      <a href="#contact" data-tab-link="contact" data-pt="Contato">Contact</a>
     </nav>
-    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+    <div class="language-switch" role="group" aria-label="Language" data-pt-label="Idioma" hidden>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="pt-BR" lang="pt-BR" aria-label="Português do Brasil" aria-pressed="false">PT-BR</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" data-pt-label="Abrir ou fechar o menu" aria-controls="main-navigation" aria-expanded="false">Menu</button>
   </header>
 
   <main>
     <section class="page active" id="home" data-page="home" aria-labelledby="home-title">
       <div class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Biological Sciences @ UFSC <span aria-hidden="true">/</span> Interdisciplinary Researcher</p>
-          <h1 id="home-title">Hello! I'm Teresa.</h1>
-          <p class="hero-intro">First-generation biology undergraduate at UFSC, Brazil, interested in systems thinking and computational approaches to emerging biological and anthropogenic risks.</p>
-          <nav class="hero-social-links" aria-label="Social profiles">
+          <p class="eyebrow"><span data-pt="Ciências Biológicas na UFSC">Biological Sciences @ UFSC</span> <span aria-hidden="true">/</span> <span data-pt="Pesquisa interdisciplinar">Interdisciplinary Researcher</span></p>
+          <h1 id="home-title" data-pt="Oi! Eu sou a Teresa.">Hello! I'm Teresa.</h1>
+          <p class="hero-intro" data-pt="Curso Ciências Biológicas na UFSC e sou da primeira geração da minha família a chegar à universidade. Quero entender como o pensamento sistêmico e os métodos computacionais podem ajudar a identificar riscos emergentes de origem biológica ou antrópica.">First-generation biology undergraduate at UFSC, Brazil, interested in systems thinking and computational approaches to emerging biological and anthropogenic risks.</p>
+          <nav class="hero-social-links" aria-label="Social profiles" data-pt-label="Perfis nas redes">
             <a href="https://www.linkedin.com/in/vitóriaconrado" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8H2v14h3V8ZM3.5 2a1.8 1.8 0 1 0 0 3.6A1.8 1.8 0 0 0 3.5 2ZM9 8H6v14h3v-7c0-1.8.4-3.4 2.6-3.4 2.2 0 2.4 1.9 2.4 3.6V22h3v-7.4c0-3.6-.8-6.3-4.8-6.3-1.9 0-3.1 1-3.7 2H9V8Z"/></svg></a>
             <a href="https://github.com/vitoriaconrado" target="_blank" rel="noreferrer" aria-label="GitHub"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.5 1 1 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1 .6-1.2-2.2-.3-4.5-1.1-4.5-4.8 0-1 .4-1.9 1-2.5-.1-.3-.4-1.2.1-2.5 0 0 .8-.3 2.6 1a9 9 0 0 1 4.8 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.2.1 2.5.6.6 1 1.5 1 2.5 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></a>
             <a href="https://orcid.org/0009-0000-1204-6485" target="_blank" rel="noreferrer" aria-label="ORCID"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8.2" cy="8.1" r="1.05"/><path d="M7.5 10.3h1.5v6.1H7.5zM11 10.3h2.1c2.2 0 3.4 1.1 3.4 3s-1.2 3.1-3.4 3.1H11v-1.3h1.9c1.3 0 2.1-.6 2.1-1.8s-.8-1.7-2.1-1.7h-.5v4.8H11v-6.1Z"/></svg></a>
             <a href="https://lattes.cnpq.br/3687382235785612" target="_blank" rel="noreferrer" aria-label="Lattes"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h10l4 4V20.5H5V3.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 3.5v4h4M8 11h8M8 14h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
           </nav>
-          <a class="text-link" href="#research" data-tab-link="research">Explore my research <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#research" data-tab-link="research"><span data-pt="Conheça minhas pesquisas">Explore my research</span> <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-portrait">
-          <img src="images/portrait.jpeg" alt="Portrait of Teresa wearing a green cap">
+          <img src="images/portrait.jpeg" alt="Portrait of Teresa wearing a green cap" data-pt-alt="Teresa de boné verde">
           <span class="portrait-caption">Florianópolis, BR<br>27°35′ S / 48°32′ W</span>
         </div>
       </div>
 
-      <nav class="home-index" aria-label="On this site">
-        <p class="eyebrow">On this site</p>
+      <nav class="home-index" aria-label="On this site" data-pt-label="Seções do site">
+        <p class="eyebrow" data-pt="Por aqui">On this site</p>
         <div class="index-links">
-          <a href="#about" data-tab-link="about"><span>01</span> A little about me <b aria-hidden="true">↗</b></a>
-          <a href="#research" data-tab-link="research"><span>02</span> Research <b aria-hidden="true">↗</b></a>
-          <a href="#projects" data-tab-link="projects"><span>03</span> Technical projects <b aria-hidden="true">↗</b></a>
-          <a href="#talks-writings" data-tab-link="talks-writings"><span>04</span> Talks &amp; writings <b aria-hidden="true">↗</b></a>
+          <a href="#about" data-tab-link="about"><span>01</span> <span data-pt="Um pouco sobre mim">A little about me</span> <b aria-hidden="true">↗</b></a>
+          <a href="#research" data-tab-link="research"><span>02</span> <span data-pt="Pesquisa">Research</span> <b aria-hidden="true">↗</b></a>
+          <a href="#projects" data-tab-link="projects"><span>03</span> <span data-pt="Projetos técnicos">Technical projects</span> <b aria-hidden="true">↗</b></a>
+          <a href="#talks-writings" data-tab-link="talks-writings"><span>04</span> <span data-pt="Palestras e textos">Talks &amp; writings</span> <b aria-hidden="true">↗</b></a>
         </div>
       </nav>
     </section>
 
     <section class="page" id="about" data-page="about" aria-labelledby="about-title" hidden>
       <div class="page-heading">
-        <p class="eyebrow">01 / About</p>
-        <h1 id="about-title">about</h1>
+        <p class="eyebrow" data-pt="01 / Sobre">01 / About</p>
+        <h1 id="about-title" data-pt="sobre mim">about</h1>
       </div>
       <div class="about-layout">
         <div>
-          <p class="large-copy">The obligatory credentials section.</p>
-          <p>I’m a first-generation college student studying biological sciences at the Federal University of Santa Catarina (UFSC) in Florianópolis, Brazil.</p>
-          <p>I keep coming back to a question about the way we produce meat. How do we weigh the risks of a new technology against those of a system we’ve grown used to?</p>
-          <p>At UFSC, I study how Brazil regulates cultivated meat. I’m also building OLARAM, an independent observatory on antimicrobial resistance in Latin America.</p>
+          <p class="large-copy" data-pt="Vamos às formalidades.">The obligatory credentials section.</p>
+          <p data-pt="Faço Ciências Biológicas na Universidade Federal de Santa Catarina (UFSC), em Florianópolis. Na minha família, sou da primeira geração a cursar o ensino superior.">I’m a first-generation college student studying biological sciences at the Federal University of Santa Catarina (UFSC) in Florianópolis, Brazil.</p>
+          <p data-pt="Quando penso em como produzimos carne, sempre volto à mesma pergunta. Como comparar os riscos de uma tecnologia nova com os de um sistema ao qual já nos acostumamos?">I keep coming back to a question about the way we produce meat. How do we weigh the risks of a new technology against those of a system we’ve grown used to?</p>
+          <p data-pt="Na UFSC, pesquiso a regulação da carne cultivada no Brasil. Em paralelo, estou criando o OLARAM, um observatório independente sobre resistência aos antimicrobianos na América Latina.">At UFSC, I study how Brazil regulates cultivated meat. I’m also building OLARAM, an independent observatory on antimicrobial resistance in Latin America.</p>
         </div>
         <dl class="facts">
-          <div><dt>Based in</dt><dd>Florianópolis, Brazil</dd></div>
-          <div><dt>Studying</dt><dd>Biological sciences</dd></div>
-          <div><dt>Interested in</dt><dd>Food systems · Public health · Biosecurity</dd></div>
-          <div><dt>Also exploring</dt><dd>Data analysis · AI safety</dd></div>
+          <div><dt data-pt="Onde moro">Based in</dt><dd data-pt="Florianópolis, SC">Florianópolis, Brazil</dd></div>
+          <div><dt data-pt="Curso">Studying</dt><dd data-pt="Ciências Biológicas">Biological sciences</dd></div>
+          <div><dt data-pt="Interesses">Interested in</dt><dd data-pt="Sistemas alimentares · Saúde pública · Biossegurança">Food systems · Public health · Biosecurity</dd></div>
+          <div><dt data-pt="Também estudo">Also exploring</dt><dd data-pt="Análise de dados · Segurança em IA">Data analysis · AI safety</dd></div>
         </dl>
       </div>
       <div class="values-section">
           <div>
-            <p class="eyebrow">What I care about</p>
-            <p class="section-hint">Ideas and pathways I want to make more visible.</p>
+            <p class="eyebrow" data-pt="O que me importa">What I care about</p>
+            <p class="section-hint" data-pt="Ideias e iniciativas que eu gostaria de ver ganhar mais espaço.">Ideas and pathways I want to make more visible.</p>
             <figure class="about-image">
               <img src="images/construction.png" alt="">
-              <figcaption>A little more context, beyond the credentials.</figcaption>
+              <figcaption data-pt="Um pouco do que fica de fora do currículo.">A little more context, beyond the credentials.</figcaption>
             </figure>
           </div>
          <div class="values-list">
-           <article><h2>Expanding youth-led initiatives and innovation</h2><p>Making independent research, collaborative project-building, and international networks more visible to students in Brazil and across the Global South.</p></article>
-           <article><h2>Latin American intellectual independence</h2><p>Recognizing and contributing (in the ways that I can) to the scientific, philosophical, and historical corpus of my land.</p></article>
-           <article><h2>Effective altruism frameworks</h2><p>Using cause prioritization and long-term thinking to guide decisions.</p></article>
-           <article><h2>Responsible & regulated AI usage</h2><p>Discussing the risks of LLMs and other types of AI growing uncontrollably. </p></article>
+           <article><h2 data-pt="Iniciativas de jovens pesquisadores">Expanding youth-led initiatives and innovation</h2><p data-pt="Quero que mais estudantes do Brasil e de outros países do Sul Global saibam que podem fazer pesquisa independente, tirar projetos do papel em conjunto e participar de redes internacionais.">Making independent research, collaborative project-building, and international networks more visible to students in Brazil and across the Global South.</p></article>
+           <article><h2 data-pt="Autonomia intelectual da América Latina">Latin American intellectual independence</h2><p data-pt="Quero conhecer melhor a produção científica, filosófica e histórica da minha terra e, na medida do possível, contribuir para ela.">Recognizing and contributing (in the ways that I can) to the scientific, philosophical, and historical corpus of my land.</p></article>
+           <article><h2 data-pt="Altruísmo eficaz">Effective altruism frameworks</h2><p data-pt="Ao decidir a que causas dedicar meu tempo, procuro levar em conta onde posso contribuir mais e o que essa escolha pode significar a longo prazo.">Using cause prioritization and long-term thinking to guide decisions.</p></article>
+           <article><h2 data-pt="Uso responsável e regulação da IA">Responsible & regulated AI usage</h2><p data-pt="Quero discutir os riscos do avanço sem controle dos grandes modelos de linguagem e de outros sistemas de inteligência artificial.">Discussing the risks of LLMs and other types of AI growing uncontrollably. </p></article>
          </div>
       </div>
       <div class="cv-sections">
         <div class="cv-section">
-          <div><p class="eyebrow">Academic education</p><p class="section-hint">Degrees, institutions, and formal academic training.</p></div>
+          <div><p class="eyebrow" data-pt="Formação acadêmica">Academic education</p><p class="section-hint" data-pt="Curso e instituição de ensino.">Degrees, institutions, and formal academic training.</p></div>
           <div class="cv-entries">
-            <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo"><span>Mar 2026 — now</span></div><div><h2>BSc in Biological Sciences</h2><p>Federal University of Santa Catarina (UFSC)</p></div></div>
+            <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo" data-pt-alt="Brasão da UFSC"><span data-pt="mar 2026 — atual">Mar 2026 — now</span></div><div><h2 data-pt="Licenciatura em Ciências Biológicas">BSc in Biological Sciences</h2><p data-pt="Universidade Federal de Santa Catarina (UFSC)">Federal University of Santa Catarina (UFSC)</p></div></div>
           </div>
         </div>
         <div class="cv-section">
-          <div><p class="eyebrow">Research experience</p></div>
+          <div><p class="eyebrow" data-pt="Experiência em pesquisa">Research experience</p></div>
           <div class="cv-entries">
             <div class="cv-entry">
-              <div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo"><span>Oct 2026 — now</span></div>
+              <div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo" data-pt-alt="Brasão da UFSC"><span data-pt="out 2026 — atual">Oct 2026 — now</span></div>
               <div>
-                <h2>Undergraduate researcher · UFSC</h2>
-                <p>As part of Professor Silvani Verruck’s research on alternative proteins, I reviewed scientific articles and official documents to map the responsibilities of Anvisa and MAPA in regulating cultivated meat. I presented the preliminary findings in Belo Horizonte.</p>
+                <h2 data-pt="Pesquisa na graduação · UFSC">Undergraduate researcher · UFSC</h2>
+                <p data-pt="No projeto sobre proteínas alternativas coordenado pela professora Silvani Verruck, revisei artigos científicos e documentos oficiais para identificar as atribuições da Anvisa e do MAPA na regulação da carne cultivada. Apresentei os resultados preliminares em Belo Horizonte.">As part of Professor Silvani Verruck’s research on alternative proteins, I reviewed scientific articles and official documents to map the responsibilities of Anvisa and MAPA in regulating cultivated meat. I presented the preliminary findings in Belo Horizonte.</p>
               </div>
             </div>
             <div class="cv-entry">
-              <div class="cv-date"><span>Dec 2026 — now</span></div>
+              <div class="cv-date"><span data-pt="dez 2026 — atual">Dec 2026 — now</span></div>
               <div>
-                <h2>Independent research · OLARAM</h2>
-                <p>I’m developing a system to collect and review updates from scientific journals and public health agencies across Latin America for the observatory.</p>
+                <h2 data-pt="Pesquisa independente · OLARAM">Independent research · OLARAM</h2>
+                <p data-pt="Para o OLARAM, estou desenvolvendo uma ferramenta que reúne publicações de periódicos científicos e de órgãos de saúde pública da América Latina para facilitar a revisão desse material.">I’m developing a system to collect and review updates from scientific journals and public health agencies across Latin America for the observatory.</p>
               </div>
             </div>
 
           </div>
         </div>
         <div class="cv-section">
-          <div><p class="eyebrow">Volunteering and collaborative work</p><p class="section-hint">Student representation, volunteer research, and collaborative initiatives.</p></div>
+          <div><p class="eyebrow" data-pt="Voluntariado e projetos coletivos">Volunteering and collaborative work</p><p class="section-hint" data-pt="Representação estudantil, pesquisa voluntária e extensão.">Student representation, volunteer research, and collaborative initiatives.</p></div>
           <div class="cv-entries">
-           <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-altprotein.webp" alt="UFSC AltProtein Project logo"><span>Feb 2026 — now</span></div><div><h2>Member, Innovation &amp; Technology Board · AltProtein Project, UFSC</h2><ul class="cv-bullets"><li>Conducting volunteer research, technical outreach, and educational programming on alternative proteins in affiliation with The Good Food Institute (GFI) Brasil.</li><li>Co-designing an undergraduate elective course and delivering practical workshops on sustainable food systems innovation.</li></ul></div></div>
-           <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo"><span>Apr — Oct 2026</span></div><div><h2>Student representative · UFSC Biological Sciences Course Board</h2><ul class="cv-bullets"><li>Served as a student representative on the undergraduate Biological Sciences Program Board (<em>Colegiado</em>) of the Federal University of Santa Catarina, advocating for student interests in curriculum decisions, academic policies, and institutional governance.</li></ul></div></div>
+           <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-altprotein.webp" alt="UFSC AltProtein Project logo" data-pt-alt="Logo do AltProtein Project UFSC"><span data-pt="fev 2026 — atual">Feb 2026 — now</span></div><div><h2 data-pt="Integrante da Diretoria de Inovação e Tecnologia · AltProtein Project UFSC">Member, Innovation &amp; Technology Board · AltProtein Project, UFSC</h2><ul class="cv-bullets"><li data-pt="Faço pesquisa voluntária e participo de ações de extensão e de formação em proteínas alternativas no projeto, que integra a rede do Good Food Institute (GFI) Brasil.">Conducting volunteer research, technical outreach, and educational programming on alternative proteins in affiliation with The Good Food Institute (GFI) Brasil.</li><li data-pt="Colaboro na elaboração de uma disciplina optativa para a graduação e ministro oficinas sobre inovação em sistemas alimentares sustentáveis.">Co-designing an undergraduate elective course and delivering practical workshops on sustainable food systems innovation.</li></ul></div></div>
+           <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-ufsc.png" alt="UFSC logo" data-pt-alt="Brasão da UFSC"><span data-pt="abr — out 2026">Apr — Oct 2026</span></div><div><h2 data-pt="Representante discente suplente · Colegiado do Curso de Ciências Biológicas da UFSC">Student representative · UFSC Biological Sciences Course Board</h2><ul class="cv-bullets"><li data-pt="Representei os estudantes nas discussões do colegiado sobre o currículo, as normas acadêmicas e a gestão do curso.">Served as a student representative on the undergraduate Biological Sciences Program Board (<em>Colegiado</em>) of the Federal University of Santa Catarina, advocating for student interests in curriculum decisions, academic policies, and institutional governance.</li></ul></div></div>
           </div>
         </div>
          <div class="cv-section">
-          <div><p class="eyebrow">Complementary learning</p><p class="section-hint">Courses, workshops, certificates, and independent study.</p></div>
+          <div><p class="eyebrow" data-pt="Formação complementar">Complementary learning</p><p class="section-hint" data-pt="Cursos, oficinas, certificações e estudos por conta própria.">Courses, workshops, certificates, and independent study.</p></div>
           <div class="cv-entries">
-            <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-out4u.jpg" alt="Out4Undergrad logo"><span>Sep — Dec 2026</span></div><div><h2>Mentee · Out for Undergrad</h2><ul class="cv-bullets"><li>Selected for a competitive 12-week mentorship and professional development cohort pairing high-potential undergraduate students with industry scientists; mentored by an Associate Scientist at Amgen.</li><li>Refined career strategy across quantitative biology, public health data analysis, and international research pathways.</li></ul></div></div>
+            <div class="cv-entry"><div class="cv-date"><img class="cv-logo" src="images/logo-out4u.jpg" alt="Out4Undergrad logo" data-pt-alt="Logo do Out for Undergrad"><span data-pt="set — dez 2026">Sep — Dec 2026</span></div><div><h2 data-pt="Programa de mentoria · Out for Undergrad">Mentee · Out for Undergrad</h2><ul class="cv-bullets"><li data-pt="Fui selecionada para um programa de 12 semanas que aproxima estudantes de graduação de cientistas da indústria. Meu mentor foi um pesquisador da Amgen.">Selected for a competitive 12-week mentorship and professional development cohort pairing high-potential undergraduate students with industry scientists; mentored by an Associate Scientist at Amgen.</li><li data-pt="Ao longo da mentoria, explorei possibilidades de atuação em biologia quantitativa e análise de dados em saúde pública, além de oportunidades de pesquisa no exterior.">Refined career strategy across quantitative biology, public health data analysis, and international research pathways.</li></ul></div></div>
           </div>
         </div>
         <div class="cv-section language-section">
-          <div><p class="eyebrow">Languages</p><p class="section-hint">Working languages and current learning.</p></div>
+          <div><p class="eyebrow" data-pt="Idiomas">Languages</p><p class="section-hint" data-pt="Línguas que uso ou estou aprendendo.">Working languages and current learning.</p></div>
           <div class="language-list">
            <article class="language-entry">
-             <div class="language-heading"><h2>Portuguese</h2><span>Native</span></div>
+             <div class="language-heading"><h2 data-pt="Português">Portuguese</h2><span data-pt="Nativo">Native</span></div>
              <dl class="language-skills">
-               <div><dt>Read</dt><dd>Fluently</dd></div>
-               <div><dt>Speak</dt><dd>Fluently</dd></div>
-               <div><dt>Write</dt><dd>Fluently</dd></div>
-               <div><dt>Understand</dt><dd>Fluently</dd></div>
+               <div><dt data-pt="Leitura">Read</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Fala">Speak</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Escrita">Write</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Compreensão">Understand</dt><dd data-pt="Fluente">Fluently</dd></div>
              </dl>
            </article>
            <article class="language-entry">
-             <div class="language-heading"><h2>English</h2><span>Fluent</span></div>
+             <div class="language-heading"><h2 data-pt="Inglês">English</h2><span data-pt="Fluente">Fluent</span></div>
              <dl class="language-skills">
-               <div><dt>Read</dt><dd>Fluently</dd></div>
-               <div><dt>Speak</dt><dd>Fluently</dd></div>
-               <div><dt>Write</dt><dd>Fluently</dd></div>
-               <div><dt>Understand</dt><dd>Fluently</dd></div>
+               <div><dt data-pt="Leitura">Read</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Fala">Speak</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Escrita">Write</dt><dd data-pt="Fluente">Fluently</dd></div>
+               <div><dt data-pt="Compreensão">Understand</dt><dd data-pt="Fluente">Fluently</dd></div>
              </dl>
            </article>
            <article class="language-entry">
-             <div class="language-heading"><h2>French</h2><span>Beginner · In development</span></div>
+             <div class="language-heading"><h2 data-pt="Francês">French</h2><span data-pt="Iniciante">Beginner · In development</span></div>
              <dl class="language-skills">
-               <div><dt>Read</dt><dd>Reasonably</dd></div>
-               <div><dt>Speak</dt><dd>A little</dd></div>
-               <div><dt>Write</dt><dd>A little</dd></div>
-               <div><dt>Understand</dt><dd>Reasonably</dd></div>
+               <div><dt data-pt="Leitura">Read</dt><dd data-pt="Razoável">Reasonably</dd></div>
+               <div><dt data-pt="Fala">Speak</dt><dd data-pt="Básica">A little</dd></div>
+               <div><dt data-pt="Escrita">Write</dt><dd data-pt="Básica">A little</dd></div>
+               <div><dt data-pt="Compreensão">Understand</dt><dd data-pt="Razoável">Reasonably</dd></div>
              </dl>
            </article>
           </div>
@@ -168,75 +173,75 @@
     </section>
 
     <section class="page" id="research" data-page="research" aria-labelledby="research-title" hidden>
-      <div class="page-heading"><p class="eyebrow">02 / Research</p><h1 id="research-title">research</h1></div>
+      <div class="page-heading"><p class="eyebrow" data-pt="02 / Pesquisa">02 / Research</p><h1 id="research-title" data-pt="pesquisa">research</h1></div>
       <div class="research-group">
-        <div class="group-label"><p class="eyebrow">Current research</p><p>Work in progress, open questions, and ongoing investigations.</p></div>
+        <div class="group-label"><p class="eyebrow" data-pt="Pesquisas em andamento">Current research</p><p data-pt="Projetos em que trabalho e perguntas que ainda estão em aberto.">Work in progress, open questions, and ongoing investigations.</p></div>
         <div class="research-items">
-          <article class="research-item"><p class="research-status">Ongoing · 2026 · UFSC</p><h2>Current regulatory frameworks for alternative proteins: Brazil and international perspectives</h2><p>The project aims to analyze the regulatory landscape applicable to alternative proteins—with an emphasis on products derived from cellular agriculture, fermentation, and other biotechnological approaches—within both Brazilian and international contexts.</p><a href="#contact" data-tab-link="contact" class="text-link">Get in touch about this work <span>↗</span></a></article>
-          <article class="research-item"><p class="research-status">Ongoing · 2026 · Independent</p><h2>OLARAM — Latin American Observatory on Antimicrobial Resistance</h2><p>OLARAM is an independent observatory currently under development that aims to continuously monitor scientific literature, epidemiological data and policy developments related to antimicrobial resistance in Latin America. Its work will focus on regional trends in resistance, gaps in surveillance and differences in national responses.</p><a href="#contact" data-tab-link="contact" class="text-link">Get in touch about this work <span>↗</span></a></article>
+          <article class="research-item"><p class="research-status" data-pt="Em andamento · 2026 · UFSC">Ongoing · 2026 · UFSC</p><h2 data-pt="Marcos regulatórios das proteínas alternativas no Brasil e no exterior">Current regulatory frameworks for alternative proteins: Brazil and international perspectives</h2><p data-pt="O projeto analisa como o Brasil e outros países regulamentam as proteínas alternativas, com ênfase nos produtos obtidos por agricultura celular, fermentação e outros processos biotecnológicos.">The project aims to analyze the regulatory landscape applicable to alternative proteins—with an emphasis on products derived from cellular agriculture, fermentation, and other biotechnological approaches—within both Brazilian and international contexts.</p><a href="#contact" data-tab-link="contact" class="text-link"><span data-pt="Vamos conversar sobre a pesquisa?">Get in touch about this work</span> <span>↗</span></a></article>
+          <article class="research-item"><p class="research-status" data-pt="Em andamento · 2026 · Pesquisa independente">Ongoing · 2026 · Independent</p><h2 data-pt="OLARAM — Observatório Latino-Americano de Resistência Antimicrobiana">OLARAM — Latin American Observatory on Antimicrobial Resistance</h2><p data-pt="O OLARAM é um observatório independente em desenvolvimento. A proposta é acompanhar de forma contínua a produção científica, os dados epidemiológicos e as políticas públicas sobre resistência aos antimicrobianos na América Latina. O foco está nas tendências regionais de resistência, nas lacunas da vigilância e nas medidas adotadas por cada país.">OLARAM is an independent observatory currently under development that aims to continuously monitor scientific literature, epidemiological data and policy developments related to antimicrobial resistance in Latin America. Its work will focus on regional trends in resistance, gaps in surveillance and differences in national responses.</p><a href="#contact" data-tab-link="contact" class="text-link"><span data-pt="Vamos conversar sobre o observatório?">Get in touch about this work</span> <span>↗</span></a></article>
         </div>
       </div>
 
       <div class="research-group">
-        <div class="group-label"><p class="eyebrow">Publications and presentations</p><p>Articles, abstracts, talks, posters, and other public outputs.</p><figure class="research-image-slot"><img src="images/poster-presentation.jpeg" alt="Poster presentation at the II International Cell Ag Brazil Conference and III Conference on Alternative Proteins"><figcaption>Poster presentation · Belo Horizonte, UFMG.</figcaption></figure></div>
-        <div class="research-items"><div class="research-item"><p class="research-status">Presented · 2026</p><h2>Institutional responsibilities of Anvisa and MAPA and regulatory gaps for cultivated meat in Brazil: a systematized mapping of scientific literature and official documents</h2><dl class="research-meta"><div><dt><b>Congress</b></dt><dd>II International Cell Ag Brazil Conference &amp; III Conference on Alternative Proteins</dd></div><div><dt><b>Date</b></dt><dd>October 2026</dd></div><div><dt><b>Place</b></dt><dd>Belo Horizonte, UFMG</dd></div></dl></div></div>
+        <div class="group-label"><p class="eyebrow" data-pt="Publicações e apresentações">Publications and presentations</p><p data-pt="Artigos, resumos, palestras e trabalhos apresentados em eventos.">Articles, abstracts, talks, posters, and other public outputs.</p><figure class="research-image-slot"><img src="images/poster-presentation.jpeg" alt="Poster presentation at the II International Cell Ag Brazil Conference and III Conference on Alternative Proteins" data-pt-alt="Apresentação de pôster na II Conferência Internacional Cell Ag Brazil e III Conferência sobre Proteínas Alternativas"><figcaption data-pt="Apresentação de pôster na UFMG, em Belo Horizonte.">Poster presentation · Belo Horizonte, UFMG.</figcaption></figure></div>
+        <div class="research-items"><div class="research-item"><p class="research-status" data-pt="Trabalho apresentado · 2026">Presented · 2026</p><h2 data-pt="Atribuições da Anvisa e do MAPA e lacunas na regulação da carne cultivada no Brasil — mapeamento sistematizado da literatura científica e de documentos oficiais">Institutional responsibilities of Anvisa and MAPA and regulatory gaps for cultivated meat in Brazil: a systematized mapping of scientific literature and official documents</h2><dl class="research-meta"><div><dt><b data-pt="Evento">Congress</b></dt><dd data-pt="II Conferência Internacional Cell Ag Brazil e III Conferência sobre Proteínas Alternativas">II International Cell Ag Brazil Conference &amp; III Conference on Alternative Proteins</dd></div><div><dt><b data-pt="Data">Date</b></dt><dd data-pt="Outubro de 2026">October 2026</dd></div><div><dt><b data-pt="Local">Place</b></dt><dd data-pt="UFMG, Belo Horizonte (MG)">Belo Horizonte, UFMG</dd></div></dl></div></div>
       </div>
     </section>
 
     <section class="page" id="projects" data-page="projects" aria-labelledby="projects-title" hidden>
       <div class="page-heading projects-heading">
-        <div><p class="eyebrow">03 / Technical projects</p><h1 id="projects-title">projects</h1></div>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter active" type="button" data-filter="all">All</button>
-          <button class="filter" type="button" data-filter="data-analysis">Data analysis</button>
-          <button class="filter" type="button" data-filter="data-repository">Data repository</button>
+        <div><p class="eyebrow" data-pt="03 / Projetos técnicos">03 / Technical projects</p><h1 id="projects-title" data-pt="projetos">projects</h1></div>
+        <div class="filters" role="group" aria-label="Filter projects" data-pt-label="Filtrar projetos">
+          <button class="filter active" type="button" data-filter="all" data-pt="Todos">All</button>
+          <button class="filter" type="button" data-filter="data-analysis" data-pt="Análise de dados">Data analysis</button>
+          <button class="filter" type="button" data-filter="data-repository" data-pt="Repositório de dados">Data repository</button>
 
         </div>
       </div>
       <div class="project-list">
         <article class="project-card" data-category="data-analysis">
-          <div class="project-number">01</div><div class="project-art"><img src="images/altprotein-startups-brazil-map.png" alt="Interactive map of alternative-protein startups in Brazil"></div>
-          <div class="project-info"><p class="eyebrow">Data analysis · 2026</p><h2>Prototype map of alternative protein startups in Brazil</h2><p>A project aimed at mapping, organizing, and visualizing the geographic distribution of Brazilian startups operating in the plant-based food, fermentation, and cultivated meat sectors. The initiative employs Python, along with geoprocessing and visualization tools. Still growing!</p><button class="text-link project-open" type="button" data-project="map">Read the project <span>↗</span></button></div>
+          <div class="project-number">01</div><div class="project-art"><img src="images/altprotein-startups-brazil-map.png" alt="Interactive map of alternative-protein startups in Brazil" data-pt-alt="Mapa interativo das startups de proteínas alternativas no Brasil"></div>
+          <div class="project-info"><p class="eyebrow" data-pt="Análise de dados · 2026">Data analysis · 2026</p><h2 data-pt="Mapa das startups de proteínas alternativas no Brasil">Prototype map of alternative protein startups in Brazil</h2><p data-pt="Onde estão as startups brasileiras que trabalham com alimentos de origem vegetal, fermentação e carne cultivada? Para visualizar essa distribuição, desenvolvi um protótipo em Python com ferramentas de geoprocessamento e visualização de dados. O mapa ainda está crescendo!">A project aimed at mapping, organizing, and visualizing the geographic distribution of Brazilian startups operating in the plant-based food, fermentation, and cultivated meat sectors. The initiative employs Python, along with geoprocessing and visualization tools. Still growing!</p><button class="text-link project-open" type="button" data-project="map"><span data-pt="Ver projeto">Read the project</span> <span>↗</span></button></div>
         </article>
         <article class="project-card" data-category="data-repository">
-          <div class="project-number">02</div><div class="project-art"><img src="images/projeto2.png" alt="Image for the cultivated-meat regulation repository"></div>
-          <div class="project-info"><p class="eyebrow">Data repository · 2026</p><h2>Cellular agriculture regulation in Brazil: open repository of reproducible research materials</h2><p>Open repository containing reproducible materials for the systematic mapping of scientific literature and official documents regarding the regulation of cultivated meat in Brazil. Includes screening records, R analysis and PRISMA documentation.</p><button class="text-link project-open" type="button" data-project="repository">Read the project <span>↗</span></button></div>
+          <div class="project-number">02</div><div class="project-art"><img src="images/projeto2.png" alt="Image for the cultivated-meat regulation repository" data-pt-alt="Prévia do repositório sobre a regulação da carne cultivada"></div>
+          <div class="project-info"><p class="eyebrow" data-pt="Repositório de dados · 2026">Data repository · 2026</p><h2 data-pt="Regulação da agricultura celular no Brasil — repositório aberto de materiais de pesquisa">Cellular agriculture regulation in Brazil: open repository of reproducible research materials</h2><p data-pt="Reuni aqui os materiais necessários para reproduzir o mapeamento da literatura científica e dos documentos oficiais sobre a regulação da carne cultivada no Brasil. O repositório inclui os registros da triagem, as análises em R e a documentação do processo de seleção segundo as diretrizes PRISMA.">Open repository containing reproducible materials for the systematic mapping of scientific literature and official documents regarding the regulation of cultivated meat in Brazil. Includes screening records, R analysis and PRISMA documentation.</p><button class="text-link project-open" type="button" data-project="repository"><span data-pt="Ver projeto">Read the project</span> <span>↗</span></button></div>
         </article>
       </div>
     </section>
 
     <section class="page" id="talks-writings" data-page="talks-writings" aria-labelledby="talks-writings-title" hidden>
-      <div class="page-heading"><p class="eyebrow">04 / Talks &amp; writings</p><h1 id="talks-writings-title">talks &amp; writings</h1></div>
+      <div class="page-heading"><p class="eyebrow" data-pt="04 / Palestras e textos">04 / Talks &amp; writings</p><h1 id="talks-writings-title" data-pt="palestras e textos">talks &amp; writings</h1></div>
       <div class="talks-writing-gallery">
-        <article class="talks-writing-card"><figure class="talks-writing-image-slot"><img src="images/writing1.webp" alt="Image for Regarding the Pain of Others"></figure><p class="note-date">Writings · Regarding the Pain of Others</p><h2>Regarding the Pain of Others: Crossing the Hurdle of Environmental Generalism in Science Communication</h2><p>Environmental generalism is one of the main methodologies used in ecology education: we speak of all the floods as if they were one; we speak of the wars, of the burning, of the long summers and short but devastating winters, as one single unit. (...)</p><a href="https://substack.com/home/post/p-191648159" data-tab-link="contact" class="text-link">Read <span>↗</span></a></article>
-        <article class="talks-writing-card"><figure class="talks-writing-image-slot"><img src="images/portrait2.jpeg" alt="Image for A Technical Introduction on AI"></figure><p class="note-date">Talks</p><h2>A Technical and Ethical Introduction to AI</h2><p>An introductory lecture on LLMs for undergrad students, focusing on the materiality of the technology and what's actually inside the "black box". I focused on translating the basics of gradient descent, AI neural networks and why the field of AI Alignment and AI Safety has become one of the most urgent discussions in the world today.</p><a href="#contact" data-tab-link="contact" class="text-link">Contact <span>↗</span></a></article>
+        <article class="talks-writing-card"><figure class="talks-writing-image-slot"><img src="images/writing1.webp" alt="Image for Regarding the Pain of Others" data-pt-alt="Imagem do ensaio Diante da dor dos outros"></figure><p class="note-date" data-pt="Ensaio · Diante da dor dos outros">Writings · Regarding the Pain of Others</p><h2 data-pt="Diante da dor dos outros — o desafio de evitar generalizações na divulgação científica sobre meio ambiente">Regarding the Pain of Others: Crossing the Hurdle of Environmental Generalism in Science Communication</h2><p data-pt="No ensino de ecologia, é comum falar do meio ambiente em termos muito gerais. Falamos de todas as enchentes como se fossem uma só. Das guerras, das queimadas, dos verões longos e dos invernos breves, mas devastadores, como se fossem uma coisa só. (…)">Environmental generalism is one of the main methodologies used in ecology education: we speak of all the floods as if they were one; we speak of the wars, of the burning, of the long summers and short but devastating winters, as one single unit. (...)</p><a href="https://substack.com/home/post/p-191648159" class="text-link"><span data-pt="Ler o ensaio">Read</span> <span>↗</span></a></article>
+        <article class="talks-writing-card"><figure class="talks-writing-image-slot"><img src="images/portrait2.jpeg" alt="Image for A Technical Introduction on AI" data-pt-alt="Imagem da palestra de introdução à inteligência artificial"></figure><p class="note-date" data-pt="Palestra">Talks</p><h2 data-pt="Uma introdução aos aspectos técnicos e éticos da inteligência artificial">A Technical and Ethical Introduction to AI</h2><p data-pt="O que há dentro da “caixa-preta” dos grandes modelos de linguagem? Em uma palestra para estudantes de graduação, falei da infraestrutura física por trás desses modelos e expliquei como uma rede neural aprende por meio da descida do gradiente. A partir daí, discuti por que é tão urgente falar em alinhamento e segurança em IA.">An introductory lecture on LLMs for undergrad students, focusing on the materiality of the technology and what's actually inside the "black box". I focused on translating the basics of gradient descent, AI neural networks and why the field of AI Alignment and AI Safety has become one of the most urgent discussions in the world today.</p><a href="#contact" data-tab-link="contact" class="text-link"><span data-pt="Entre em contato">Contact</span> <span>↗</span></a></article>
 
       </div>
     </section>
 
     <section class="page" id="contact" data-page="contact" aria-labelledby="contact-title" hidden>
       <div class="contact-page">
-        <p class="eyebrow">05 / Contact</p>
-        <h1 id="contact-title">contact</h1>
-        <p class="large-copy">Have a project, a paper, or a curious thread to share?</p>
+        <p class="eyebrow" data-pt="05 / Contato">05 / Contact</p>
+        <h1 id="contact-title" data-pt="contato">contact</h1>
+        <p class="large-copy" data-pt="Tem um projeto em mente, um artigo para indicar ou alguma ideia que não sai da sua cabeça?">Have a project, a paper, or a curious thread to share?</p>
         <a class="email-link" href="mailto:vv.ss.teresa@gmail.com">vv.ss.teresa@gmail.com <span>↗</span></a>
         <div class="contact-directory">
-          <p class="eyebrow">Find me elsewhere</p>
+          <p class="eyebrow" data-pt="Onde mais me encontrar">Find me elsewhere</p>
           <div class="contact-links">
-            <a href="https://www.linkedin.com/in/vitóriaconrado" target="_blank" rel="noreferrer"><span class="contact-icon">in</span><span>LinkedIn<small>Professional profile</small></span><b>↗</b></a>
-            <a href="https://github.com/vitoriaconrado" target="_blank" rel="noreferrer"><span class="contact-icon">⌘</span><span>GitHub<small>Code and repositories</small></span><b>↗</b></a>
-            <a href="https://orcid.org/0009-0000-1204-6485" target="_blank" rel="noreferrer"><span class="contact-icon">iD</span><span>ORCID<small>Researcher identifier</small></span><b>↗</b></a>
-            <a href="https://lattes.cnpq.br/3687382235785612" target="_blank" rel="noreferrer"><span class="contact-icon">L</span><span>Lattes<small>Academic curriculum</small></span><b>↗</b></a>
+            <a href="https://www.linkedin.com/in/vitóriaconrado" target="_blank" rel="noreferrer"><span class="contact-icon">in</span><span>LinkedIn<small data-pt="Perfil profissional">Professional profile</small></span><b>↗</b></a>
+            <a href="https://github.com/vitoriaconrado" target="_blank" rel="noreferrer"><span class="contact-icon">⌘</span><span>GitHub<small data-pt="Código e repositórios">Code and repositories</small></span><b>↗</b></a>
+            <a href="https://orcid.org/0009-0000-1204-6485" target="_blank" rel="noreferrer"><span class="contact-icon">iD</span><span>ORCID<small data-pt="Identificador ORCID">Researcher identifier</small></span><b>↗</b></a>
+            <a href="https://lattes.cnpq.br/3687382235785612" target="_blank" rel="noreferrer"><span class="contact-icon">L</span><span>Lattes<small data-pt="Currículo acadêmico">Academic curriculum</small></span><b>↗</b></a>
           </div>
         </div>
-        <a href="#home" data-tab-link="home" class="back-link">Back to the beginning ↑</a>
+        <a href="#home" data-tab-link="home" class="back-link" data-pt="Voltar ao início ↑">Back to the beginning ↑</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <span>© 2026 Vitória Teresa</span>
-    <nav class="social-links" aria-label="Social links">
+    <nav class="social-links" aria-label="Social links" data-pt-label="Redes e perfis acadêmicos">
       <a href="https://www.linkedin.com/in/vitóriaconrado" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8H2v14h3V8ZM3.5 2a1.8 1.8 0 1 0 0 3.6A1.8 1.8 0 0 0 3.5 2ZM9 8H6v14h3v-7c0-1.8.4-3.4 2.6-3.4 2.2 0 2.4 1.9 2.4 3.6V22h3v-7.4c0-3.6-.8-6.3-4.8-6.3-1.9 0-3.1 1-3.7 2H9V8Z"/></svg></a>
       <a href="https://github.com/vitoriaconrado" target="_blank" rel="noreferrer" aria-label="GitHub"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1 .6-1.2-2.2-.3-4.5-1.1-4.5-4.8 0-1 .4-1.9 1-2.5-.1-.3-.4-1.2.1-2.5 0 0 .8-.3 2.6 1a9 9 0 0 1 4.8 0c1.8-1.3 2.6-1 2.6-1 .5 1.3.2 2.2.1 2.5.6.6 1 1.5 1 2.5 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></a>
       <a href="https://orcid.org/0009-0000-1204-6485" target="_blank" rel="noreferrer" aria-label="ORCID"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8.2" cy="8.1" r="1.05"/><path d="M7.5 10.3h1.5v6.1H7.5zM11 10.3h2.1c2.2 0 3.4 1.1 3.4 3s-1.2 3.1-3.4 3.1H11v-1.3h1.9c1.3 0 2.1-.6 2.1-1.8s-.8-1.7-2.1-1.7h-.5v4.8H11v-6.1Z"/></svg></a>
@@ -246,8 +251,11 @@
   </footer>
 
   <dialog class="project-dialog" aria-labelledby="dialog-title">
-    <button class="dialog-close" type="button" aria-label="Close project details">×</button>
-    <p class="eyebrow" id="dialog-kicker">Research · 2026</p><h2 id="dialog-title">Brazil’s bio-startup map</h2><p id="dialog-copy">A visual index of companies working with biology, health, and the environment across Brazil.</p><a id="dialog-link" class="text-link" href="https://altprotein-startups-brazil-map-wivtipmzexyq5w9hxkg8td.streamlit.app/" target="_blank" rel="noreferrer">Open interactive map ↗</a>
+    <button class="dialog-close" type="button" aria-label="Close project details" data-pt-label="Fechar detalhes do projeto">×</button>
+    <p class="eyebrow" id="dialog-kicker"></p>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-copy"></p>
+    <a id="dialog-link" class="text-link" target="_blank" rel="noreferrer"></a>
   </dialog>
   <script src="script.js"></script>
 </body>
