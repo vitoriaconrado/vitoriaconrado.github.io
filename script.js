@@ -3,34 +3,6 @@ const tabLinks = [...document.querySelectorAll("[data-tab-link]")];
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".tab-nav");
 const dialog = document.querySelector(".project-dialog");
-const statusTitle = document.querySelector("#current-status-title");
-const statusDescription = document.querySelector("#current-status-description");
-const statusControls = [...document.querySelectorAll(".status-control")];
-const currentUpdates = [
-  ["Updating this site", "That's right, this one!"],
-  ["Updating my Notion archive", "Organizing notes, code, and boilerplates."],
-];
-
-let currentStatusIndex = 0;
-let statusTimer;
-
-function showStatus(index) {
-  currentStatusIndex = index;
-  statusTitle.classList.add("status-changing");
-  statusDescription.classList.add("status-changing");
-  window.setTimeout(() => {
-    statusTitle.textContent = currentUpdates[index][0];
-    statusDescription.textContent = currentUpdates[index][1];
-    statusTitle.classList.remove("status-changing");
-    statusDescription.classList.remove("status-changing");
-  }, 180);
-  statusControls.forEach((control) => control.classList.toggle("active", Number(control.dataset.statusIndex) === index));
-}
-
-function startStatusRotation() {
-  window.clearInterval(statusTimer);
-  statusTimer = window.setInterval(() => showStatus((currentStatusIndex + 1) % currentUpdates.length), 6000);
-}
 
 function showPage(name) {
   const pageName = pages.some((page) => page.dataset.page === name) ? name : "home";
@@ -39,12 +11,25 @@ function showPage(name) {
     page.hidden = !isActive;
     page.classList.toggle("active", isActive);
   });
-  tabLinks.forEach((link) => link.classList.toggle("active", link.dataset.tabLink === pageName));
+  tabLinks.forEach((link) => {
+    const active = link.dataset.tabLink === pageName;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
   document.title = `${pageName === "home" ? "Vitória Teresa" : `${pageName[0].toUpperCase()}${pageName.slice(1)} — Vitória Teresa`}`;
   nav.classList.remove("open");
   menuToggle.setAttribute("aria-expanded", "false");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && nav.classList.contains("open")) {
+    nav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.focus();
+  }
+});
 
 function route() {
   showPage(window.location.hash.slice(1) || "home");
@@ -59,16 +44,11 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", String(isOpen));
 });
 
-statusControls.forEach((control) => {
-  control.addEventListener("click", () => {
-    showStatus(Number(control.dataset.statusIndex));
-    startStatusRotation();
-  });
-});
-startStatusRotation();
-
-document.querySelectorAll(".filter").forEach((filter) => {
+const filters = document.querySelectorAll(".filter");
+filters.forEach((filter) => {
+  filter.setAttribute("aria-pressed", String(filter.classList.contains("active")));
   filter.addEventListener("click", () => {
+    filters.forEach((item) => item.setAttribute("aria-pressed", String(item === filter)));
     document.querySelector(".filter.active").classList.remove("active");
     filter.classList.add("active");
     document.querySelectorAll(".project-card").forEach((card) => {
@@ -80,7 +60,6 @@ document.querySelectorAll(".filter").forEach((filter) => {
 
 const projectDetails = {
   map: ["Data analysis · 2026", "Alt Protein Startups Brazil Map", "An interactive map of Brazilian startups working in cultivated meat, fermentation, and plant-based food innovation.", "https://altprotein-startups-brazil-map-wivtipmzexyq5w9hxkg8td.streamlit.app/", "Open interactive map ↗"],
-  web: ["Web experiment · ongoing", "In construction", "A quiet digital notebook for collecting observations, textures, and questions from everyday walks.", "#", "Project notes coming soon ↗"],
   repository: ["Data repository · 2026", "Reproducible materials for the study of cultivated meat regulation (Brazil)", "Open repository containing reproducible materials for the systematic mapping of scientific literature and official documents regarding the regulation of cultivated meat in Brazil. Includes screening records, R analysis, and PRISMA methodology documentation.", "https://github.com/vitoriaconrado/cultivated-meat-brazil-review", "Open GitHub repository ↗"],
 };
 
