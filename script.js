@@ -18,10 +18,12 @@ for (const [name, source] of [["aria-label", "data-pt-label"], ["alt", "data-pt-
   }
 }
 
+const siteName = document.title;
+
 function updateTitle() {
   const current = nav.querySelector('[aria-current="page"]');
   document.title = current && current.dataset.tabLink !== "home"
-    ? `${current.textContent} — Vitória Teresa` : "Vitória Teresa";
+    ? `${current.textContent} — ${siteName}` : siteName;
 }
 
 function setLanguage(language) {
